@@ -1,0 +1,27 @@
+name: "案例投稿"
+description: "提交获得授权并脱敏的案例"
+body:
+  - type: textarea
+    id: field-0
+    attributes:
+      label: "案例背景与性质"
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "任务、角色和权限变化"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "指标、来源与局限"
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: "公开授权和脱敏说明"
+    validations:
+      required: true

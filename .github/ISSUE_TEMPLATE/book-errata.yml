@@ -1,0 +1,21 @@
+name: "书籍勘误"
+description: "报告版本、位置与核验依据"
+body:
+  - type: textarea
+    id: field-0
+    attributes:
+      label: "书籍版本与章节"
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "问题与建议"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "核验依据"
+    validations:
+      required: true

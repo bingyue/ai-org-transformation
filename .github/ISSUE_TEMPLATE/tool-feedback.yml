@@ -1,0 +1,21 @@
+name: "工具反馈"
+description: "反馈模板的实际使用问题"
+body:
+  - type: textarea
+    id: field-0
+    attributes:
+      label: "工具名称与使用情境"
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "问题与影响"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "改进建议及依据"
+    validations:
+      required: true
